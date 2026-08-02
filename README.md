@@ -115,7 +115,7 @@ Netflix-TV-Shows-Analysis/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/SimranBhasin13200/Netflix-TV-Shows-Analysis.git
+git clone https://github.com/simranbhasin310/Netflix-TV-Shows-Analysis.git
 ```
 
 ### Navigate to the Project Directory
@@ -198,7 +198,7 @@ This project helped strengthen understanding of:
 
 **Simran Bhasin**
 
-GitHub: https://github.com/SimranBhasin13200
+GitHub: https://github.com/simranbhasin310
 
 ---
 
