@@ -195,12 +195,10 @@ This project helped strengthen understanding of:
 ---
 
 ## 👩‍💻 Author
-
 **Simran Bhasin**
-
-GitHub: https://github.com/simranbhasin310
-
----
+📧 Email: simranbhasin310@gmail.com  
+💼 LinkedIn: https://www.linkedin.com/in/simranbhasin310  
+🐙 GitHub: https://github.com/simranbhasin310
 
 ## ⭐ Support
 
