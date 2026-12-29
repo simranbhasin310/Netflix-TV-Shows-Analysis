@@ -194,17 +194,24 @@ This project helped strengthen understanding of:
 
 ---
 
-## 👩‍💻 Author
-**Simran Bhasin**
-📧 Email: simranbhasin310@gmail.com  
-💼 LinkedIn: https://www.linkedin.com/in/simranbhasin310  
-🐙 GitHub: https://github.com/simranbhasin310
+<div align="center">
 
-## ⭐ Support
+### 👩‍💻 About the Author
 
-If you found this project useful, consider giving it a ⭐ on GitHub.
+**Simran Bhasin** | Data Analyst | Data Science & Machine Learning
 
-## 📜 License
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/simranbhasin310/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github)](https://github.com/simranbhasin310)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-maroon?logo=googlechrome)](https://simranbhasin310.github.io/)
 
-This project is created for educational and portfolio purposes.
+</div>
 
+---
+
+<div align="center">
+
+⭐ If you found this project useful, consider giving it a star on GitHub!
+
+*This project is created for educational and portfolio purposes.*
+
+</div>
