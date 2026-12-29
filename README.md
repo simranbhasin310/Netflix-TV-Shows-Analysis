@@ -210,7 +210,9 @@ This project helped strengthen understanding of:
 
 ### 👩‍💻 About the Author
 
-**Simran Bhasin** | Data Analyst | Data Science & Machine Learning
+**Simran Bhasin** 
+
+Data Analyst | Data Science & Machine Learning
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/simranbhasin310/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github)](https://github.com/simranbhasin310)
